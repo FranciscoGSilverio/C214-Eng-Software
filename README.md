@@ -63,3 +63,10 @@ C214-Eng-Software.git/
 │── tsconfig.json          # Configurações do TypeScript
 │── package.json           # Scripts e dependências
 │── README.md              # Documentação do projeto
+
+--
+## Resolução do conflito de merge
+
+Ambos os colaboradores modificaram a mesma linha de código no arquivo index.js.
+
+Para resolver foi necessário atualizar o repositório local e aceitar a mudança que julgar adequada. No caso foi mantida a mudança puxada do repositório, não a local
