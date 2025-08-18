@@ -2,7 +2,7 @@ import express, { Application, Request, Response } from "express";
 import userRoutes from "./routes/userRoutes";
 
 const app: Application = express();
-const PORT = process.env.PORT || 8080;
+const PORT = process.env.PORT || 6000;
 
 app.use(express.json());
 
