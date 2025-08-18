@@ -64,6 +64,7 @@ C214-Eng-Software.git/
 │── package.json           # Scripts e dependências
 │── README.md              # Documentação do projeto
 
+```
 --
 ## Resolução do conflito de merge
 
