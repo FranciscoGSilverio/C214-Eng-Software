@@ -71,3 +71,13 @@ C214-Eng-Software.git/
 Ambos os colaboradores modificaram a mesma linha de código no arquivo index.js.
 
 Para resolver foi necessário atualizar o repositório local e aceitar a mudança que julgar adequada. No caso foi mantida a mudança puxada do repositório, não a local
+
+--
+## Resolução da regressão identificada pelos testes
+
+Ao gerar uma regressão na implementação de um controller, o teste unitário referente a função modificada foi quebrado.
+
+![Alt text](./assets/test-error.png)
+
+Para que o teste funcionasse novamente, foi necessário atualizar a função para que atenda aos requisitos.
+
