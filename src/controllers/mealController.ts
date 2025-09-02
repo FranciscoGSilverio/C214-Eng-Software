@@ -11,7 +11,8 @@ export const getMeals = (req: Request, res: Response) => {
 
 export const createMeal = (req: Request, res: Response) => {
   const { name } = req.body;
-  if (!name) return res.status(400).json({ error: "Name is required" });
+  // retirei a condicional, ocasionando em um regressão no código
+  // if (!name) return res.status(400).json({ error: "Name is required" });
 
   const newMeal = { id: Date.now(), name };
   meals.push(newMeal);
